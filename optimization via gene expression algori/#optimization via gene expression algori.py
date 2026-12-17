@@ -1,7 +1,8 @@
 #optimization via gene expression algorithm
 import random
 import statistics
-
+print("Name: Abbas Khan")
+print("Usn: 1BM25CS400")
 random.seed(42)
 
 POPULATION_SIZE = 20
