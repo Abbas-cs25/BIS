@@ -4,7 +4,8 @@ import matplotlib.pyplot as plt
 
 local_target = np.array([3, 3])
 global_target = np.array([8, 8])
-
+print("Name: Abbas Khan")
+print("Usn: 1BM25CS400")
 def temperature(position):
     local_heat = 20 * np.exp(-np.sum((position - local_target)**2))
     global_heat = 40 * np.exp(-np.sum((position - global_target)**2))
