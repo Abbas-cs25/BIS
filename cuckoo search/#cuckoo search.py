@@ -4,7 +4,8 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import math
-
+print("Name: Abbas Khan")
+print("Usn: 1BM25CS400")
 a = np.array([100, 120, 150], dtype=float)
 b = np.array([5.0, 5.5, 5.0], dtype=float)
 c = np.array([0.004, 0.006, 0.009], dtype=float)
