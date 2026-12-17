@@ -1,6 +1,8 @@
 # Cellular Automata-Based Task Scheduling
 # Sequential and Parallel Scheduling
 import random
+print("Name: Abbas Khan")
+print("Usn: 1BM25CS400")
 
 tasks = {
     0: 4,
