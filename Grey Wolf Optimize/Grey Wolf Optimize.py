@@ -1,6 +1,7 @@
 # Grey Wolf Optimize
 import numpy as np
-
+print("Name: Abbas Khan")
+print("Usn: 1BM25CS400")  
 nodes = 5
 
 capacity = np.array([
