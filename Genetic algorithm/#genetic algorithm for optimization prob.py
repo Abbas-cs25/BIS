@@ -3,7 +3,8 @@
 import numpy as np
 import matplotlib.pyplot as plt
 import random
-
+print("Name: Abbas Khan")
+print("Usn: 1BM25CS400")      
 START = np.array([0, 0])
 GOAL = np.array([10, 10])
 
