@@ -1,7 +1,8 @@
 
 import numpy as np
 import matplotlib.pyplot as plt
-
+print("Name: Abbas Khan")
+print("Usn: 1BM25CS400")
 distance = np.array([
     [0, 10, 15, 20],
     [10, 0, 35, 25],
